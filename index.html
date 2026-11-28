@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS for Equity and Social Justice</title>
+<meta name="description" content="Web maps for equity and social justice by Wil Waters.">
+<style>
+:root{--bg:#f7f6f3;--fg:#1d1d1f;--muted:#5f6368;--card:#fff;--line:#dedbd4;--accent:#1f5f8b}
+@media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ecebe6;--muted:#a3a29c;--card:#1f1f1d;--line:#363532;--accent:#7fb6dd}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:40px 16px 64px}
+h1{font:700 32px/1.15 Georgia,serif;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.tile .img{display:block;aspect-ratio:16/10;background:var(--line)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile .soon{display:flex;align-items:center;justify-content:center;height:100%;color:var(--muted);font:600 14px sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+h2{font:700 19px/1.25 Georgia,serif;margin:0 0 6px}
+h2 a{color:inherit;text-decoration:none}
+h2 a:hover{text-decoration:underline}
+.body p{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+.links{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.links a{font:600 14px sans-serif;padding:8px 12px;border-radius:6px;text-decoration:none;border:1px solid var(--accent);color:var(--accent)}
+.links a.app{background:var(--accent);color:var(--bg)}
+.links a:focus-visible,h2 a:focus-visible,.img:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{margin-top:40px;color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>GIS for Equity and Social Justice</h1>
+  <p class="sub">Free, open web maps that use public data to show where harm and vulnerability fall, and where they came from.</p>
+
+  <div class="grid">
+    <article class="tile">
+      <a class="img" href="https://wilfredwaters.github.io/atlanta-geographical-expedition/" aria-hidden="true" tabindex="-1"><img src="img/atlanta-geographical-expedition.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+        <h2><a href="https://wilfredwaters.github.io/atlanta-geographical-expedition/">Social Geographical Expedition</a></h2>
+        <p>CDC Social Vulnerability Index by census tract for Atlanta and Metro Detroit, with each tract's structural drivers, set against 1930s redlining maps and historic streetcar lines.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/atlanta-geographical-expedition/">Open map</a>
+          <a href="https://github.com/wilfredwaters/atlanta-geographical-expedition">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile">
+      <a class="img" href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/" aria-hidden="true" tabindex="-1"><img src="img/confederate-monuments-and-lynchings.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+        <h2><a href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/">Monuments and Lynchings</a></h2>
+        <p>A timeline map of Confederate monument dedications and removals over lynching victims in the United States, 1865 to today. Content warning: racial terror killings.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/">Open map</a>
+          <a href="https://github.com/wilfredwaters/confederate-monuments-and-lynchings">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile">
+      <div class="img"><div class="soon">Coming soon</div></div>
+      <div class="body">
+        <h2>Domestic Help Abuse Map</h2>
+        <p>Reported abuse of migrant domestic workers in the Gulf and Lebanon, 1999 to 2014, animated month by month with sources and workers' nationalities.</p>
+      </div>
+    </article>
+  </div>
+
+  <footer>By Wil Waters, <a href="https://www.meetup.com/spatial-sql-atl/">Atlanta Geographical Expedition</a>.</footer>
+</main>
+</body>
+</html>
