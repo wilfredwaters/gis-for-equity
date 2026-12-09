@@ -3,68 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GIS for Equity and Social Justice</title>
+<title>Moral Ambition in Geospatial</title>
 <meta name="description" content="Web maps for equity and social justice by Wil Waters.">
 <style>
 :root{--bg:#f7f6f3;--fg:#1d1d1f;--muted:#5f6368;--card:#fff;--line:#dedbd4;--accent:#1f5f8b}
 @media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ecebe6;--muted:#a3a29c;--card:#1f1f1d;--line:#363532;--accent:#7fb6dd}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,"Segoe UI",Arial,sans-serif}
-main{max-width:1100px;margin:0 auto;padding:40px 16px 64px}
+main{max-width:1100px;margin:0 auto;padding:40px 28px 64px;position:relative}
 h1{font:700 32px/1.15 Georgia,serif;margin:0 0 8px}
 .sub{color:var(--muted);margin:0 0 32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:72px}
+.body p.stage{font:800 13px/1 -apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:-14px -16px 12px;padding:9px 16px;color:#fff}
+:root{--injury:#c62828;--repair:#1f5fbf}
+.tile.injury{border:4px solid var(--injury)}
+.tile.repair{border:4px solid var(--repair)}
+.body p.stage.injury{background:var(--injury)}
+.body p.stage.repair{background:var(--repair)}
+#arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;--arrow:#000}
+@media (prefers-color-scheme:dark){#arrows{--arrow:#ecebe6}}
+#arrows path{fill:none;stroke:var(--arrow);stroke-width:10;stroke-linejoin:round}
+#arrows marker path{fill:var(--arrow);stroke:none}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .tile .img{display:block;aspect-ratio:16/10;background:var(--line)}
 .tile img{width:100%;height:100%;object-fit:cover;display:block}
 .tile .soon{display:flex;align-items:center;justify-content:center;height:100%;color:var(--muted);font:600 14px sans-serif;letter-spacing:.06em;text-transform:uppercase}
 .body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
-h2{font:700 19px/1.25 Georgia,serif;margin:0 0 6px}
-h2 a{color:inherit;text-decoration:none}
-h2 a:hover{text-decoration:underline}
+h3{font:700 19px/1.25 Georgia,serif;margin:0 0 6px}
+h3 a{color:inherit;text-decoration:none}
+h3 a:hover{text-decoration:underline}
 .body p{margin:0 0 14px;color:var(--muted);font-size:14.5px}
 .links{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
 .links a{font:600 14px sans-serif;padding:8px 12px;border-radius:6px;text-decoration:none;border:1px solid var(--accent);color:var(--accent)}
 .links a.app{background:var(--accent);color:var(--bg)}
-.links a:focus-visible,h2 a:focus-visible,.img:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.links a:focus-visible,h3 a:focus-visible,.img:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
 </style>
 </head>
 <body>
 <main>
-  <h1>GIS for Equity and Social Justice</h1>
-  <p class="sub">Free, open web maps that use public data to show where harm and vulnerability fall, and where they came from.</p>
+  <h1>Moral Ambition in Geospatial</h1>
+  <p class="sub">Free, open web maps that use public data to show where harm and vulnerability fall, and where they came from. The arrows follow my career.</p>
+  <svg id="arrows" aria-hidden="true"><defs><marker id="head" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs></svg>
 
   <div class="grid">
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/atlanta-geographical-expedition/" aria-hidden="true" tabindex="-1"><img src="img/atlanta-geographical-expedition.jpg" alt="" loading="lazy"></a>
-      <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/atlanta-geographical-expedition/">Atlanta Geographical Expedition</a></h2>
-        <p>CDC Social Vulnerability Index by census tract for Atlanta and Metro Detroit, with each tract's structural drivers, set against 1930s redlining maps and historic streetcar lines. A 3D view raises the tracts into terrain.</p>
-        <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/atlanta-geographical-expedition/">Open map</a>
-          <a href="https://github.com/wilfredwaters/atlanta-geographical-expedition">Code on GitHub</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/" aria-hidden="true" tabindex="-1"><img src="img/confederate-monuments-and-lynchings.jpg" alt="" loading="lazy"></a>
-      <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/">Monuments and Lynchings</a></h2>
-        <p>A timeline map of Confederate monument dedications and removals over lynching victims in the United States, 1865 to today. Content warning: racial terror killings.</p>
-        <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/">Open map</a>
-          <a href="https://github.com/wilfredwaters/confederate-monuments-and-lynchings">Code on GitHub</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="tile">
+    <article class="tile injury">
       <a class="img" href="https://wilfredwaters.github.io/phnom-penh-evictions/" aria-hidden="true" tabindex="-1"><img src="img/phnom-penh-evictions.jpg" alt="" loading="lazy"></a>
       <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/phnom-penh-evictions/">Phnom Penh Evictions</a></h2>
+          <p class="stage injury">Moral Injury 1</p>
+        <h3><a href="https://wilfredwaters.github.io/phnom-penh-evictions/">Phnom Penh Evictions</a></h3>
         <p>Nearly 30,000 families evicted from Phnom Penh's informal settlements, 1990 to 2012, traced to the relocation sites they were sent to, with 12,000 more families under threat by 2014. From Sahmakum Teang Tnaut's records.</p>
         <div class="links">
           <a class="app" href="https://wilfredwaters.github.io/phnom-penh-evictions/">Open map</a>
@@ -72,34 +60,11 @@ footer a{color:var(--accent)}
         </div>
       </div>
     </article>
-
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/kafala-bans/" aria-hidden="true" tabindex="-1"><img src="img/kafala-bans.jpg" alt="" loading="lazy"></a>
-      <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/kafala-bans/">Kafala Migration Bans</a></h2>
-        <p>Bans on migrant domestic workers between their home countries and the Kafala states, month by month, 1980 to 2026, each with its news sources. Rebuilds a 2014 CartoDB map.</p>
-        <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/kafala-bans/">Open map</a>
-          <a href="https://github.com/wilfredwaters/kafala-bans">Code on GitHub</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/domestic-help-abuse-map/" aria-hidden="true" tabindex="-1"><img src="img/domestic-help-abuse-map.jpg" alt="" loading="lazy"></a>
-      <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/domestic-help-abuse-map/">Domestic Help Abuse Map</a></h2>
-        <p>Reported abuse of migrant domestic workers in the Gulf and Lebanon, 1999 to 2014, animated month by month with sources and workers' nationalities. Content warning: murder, suicide, rape and torture.</p>
-        <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/domestic-help-abuse-map/">Open map</a>
-          <a href="https://github.com/wilfredwaters/domestic-help-abuse-map">Code on GitHub</a>
-        </div>
-      </div>
-    </article>
-    <article class="tile">
+    <article class="tile injury">
       <a class="img" href="https://wilfredwaters.github.io/indochina-bombing/" aria-hidden="true" tabindex="-1"><img src="img/indochina-bombing.jpg" alt="" loading="lazy"></a>
       <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/indochina-bombing/">Indochina Bombing</a></h2>
+          <p class="stage injury">Moral Injury 2</p>
+        <h3><a href="https://wilfredwaters.github.io/indochina-bombing/">Indochina Bombing</a></h3>
         <p>1.6 million US bombing records over Laos, Cambodia and Vietnam, 1965 to 1973, animated month by month. A first version; a fuller map is planned.</p>
         <div class="links">
           <a class="app" href="https://wilfredwaters.github.io/indochina-bombing/">Open map</a>
@@ -107,43 +72,35 @@ footer a{color:var(--accent)}
         </div>
       </div>
     </article>
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/regime-change/" aria-hidden="true" tabindex="-1"><img src="img/regime-change.jpg" alt="" loading="lazy"></a>
+    <article class="tile injury">
+      <a class="img" href="https://wilfredwaters.github.io/domestic-help-abuse-map/" aria-hidden="true" tabindex="-1"><img src="img/domestic-help-abuse-map.jpg" alt="" loading="lazy"></a>
       <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/regime-change/">Regime Change by Five Powers</a></h2>
-        <p>118 attempts by the US, USSR/Russia, Britain, France and Germany to overthrow foreign governments, 1893 to 2026, with death tolls. Pick the powers; for the US, rankings by president and party.</p>
+          <p class="stage injury">Moral Injury 3</p>
+        <h3><a href="https://wilfredwaters.github.io/domestic-help-abuse-map/">Domestic Help Abuse Map</a></h3>
+        <p>Reported abuse of migrant domestic workers in the Gulf and Lebanon, 1999 to 2014, animated month by month with sources and workers' nationalities. Content warning: murder, suicide, rape and torture.</p>
         <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/regime-change/">Open map</a>
-          <a href="https://github.com/wilfredwaters/regime-change">Code on GitHub</a>
+          <a class="app" href="https://wilfredwaters.github.io/domestic-help-abuse-map/">Open map</a>
+          <a href="https://github.com/wilfredwaters/domestic-help-abuse-map">Code on GitHub</a>
         </div>
       </div>
     </article>
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/usaid-deaths/" aria-hidden="true" tabindex="-1"><img src="img/usaid-deaths.jpg" alt="" loading="lazy"></a>
+    <article class="tile injury">
+      <a class="img" href="https://wilfredwaters.github.io/kafala-bans/" aria-hidden="true" tabindex="-1"><img src="img/kafala-bans.jpg" alt="" loading="lazy"></a>
       <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/usaid-deaths/">“Not a Single Name”: Deaths After the USAID Cuts</a></h2>
-        <p>61 people reported to have died after the 2025 US aid cuts, month by month on a globe, each with sources, against official claims that no one did. Content warning: deaths of children, suicide.</p>
+          <p class="stage injury">Moral Injury 4</p>
+        <h3><a href="https://wilfredwaters.github.io/kafala-bans/">Kafala Migration Bans</a></h3>
+        <p>Bans on migrant domestic workers between their home countries and the Kafala states, month by month, 1980 to 2026, each with its news sources. Rebuilds a 2014 CartoDB map.</p>
         <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/usaid-deaths/">Open map</a>
-          <a href="https://github.com/wilfredwaters/usaid-deaths">Code on GitHub</a>
+          <a class="app" href="https://wilfredwaters.github.io/kafala-bans/">Open map</a>
+          <a href="https://github.com/wilfredwaters/kafala-bans">Code on GitHub</a>
         </div>
       </div>
     </article>
-    <article class="tile">
-      <a class="img" href="https://wilfredwaters.github.io/khashoggi-inquiry/" aria-hidden="true" tabindex="-1"><img src="img/khashoggi-inquiry.jpg" alt="" loading="lazy"></a>
-      <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/khashoggi-inquiry/">Thirteen Fifteen: The Killing of Jamal Khashoggi</a></h2>
-        <p>The UN inquiry as a 3D replay: the jets, the body double, the cover-up and the search. Play the story, or scroll the report and the map follows your reading. Content warning: murder.</p>
-        <div class="links">
-          <a class="app" href="https://wilfredwaters.github.io/khashoggi-inquiry/">Open map</a>
-          <a href="https://github.com/wilfredwaters/khashoggi-inquiry">Code on GitHub</a>
-        </div>
-      </div>
-    </article>
-    <article class="tile">
+    <article class="tile repair">
       <a class="img" href="https://wilfredwaters.github.io/sofia-to-dc/" aria-hidden="true" tabindex="-1"><img src="img/sofia-to-dc.jpg" alt="" loading="lazy"></a>
       <div class="body">
-        <h2><a href="https://wilfredwaters.github.io/sofia-to-dc/">Sofia to Washington DC by Bicycle</a></h2>
+          <p class="stage repair">Moral Repair 1</p>
+        <h3><a href="https://wilfredwaters.github.io/sofia-to-dc/">Sofia to Washington DC by Bicycle</a></h3>
         <p>I worked in Kuwait, then in Qatar, where significant moral injuries built up. In 2018 I rode a bike from Bulgaria to Washington DC. Replay the 92 days in 3D, with my daily reports, photos and the effort it took.</p>
         <div class="links">
           <a class="app" href="https://wilfredwaters.github.io/sofia-to-dc/">Open map</a>
@@ -151,9 +108,126 @@ footer a{color:var(--accent)}
         </div>
       </div>
     </article>
+    <article class="tile injury">
+      <a class="img" href="https://wilfredwaters.github.io/khashoggi-inquiry/" aria-hidden="true" tabindex="-1"><img src="img/khashoggi-inquiry.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+          <p class="stage injury">Moral Injury 5</p>
+        <h3><a href="https://wilfredwaters.github.io/khashoggi-inquiry/">Thirteen Fifteen: The Killing of Jamal Khashoggi</a></h3>
+        <p>The UN inquiry as a 3D replay: the jets, the body double, the cover-up and the search. Play the story, or scroll the report and the map follows your reading. Content warning: murder.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/khashoggi-inquiry/">Open map</a>
+          <a href="https://github.com/wilfredwaters/khashoggi-inquiry">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="tile injury">
+      <a class="img" href="https://wilfredwaters.github.io/regime-change/" aria-hidden="true" tabindex="-1"><img src="img/regime-change.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+          <p class="stage injury">Moral Injury 6</p>
+        <h3><a href="https://wilfredwaters.github.io/regime-change/">Regime Change by Five Powers</a></h3>
+        <p>118 attempts by the US, USSR/Russia, Britain, France and Germany to overthrow foreign governments, 1893 to 2026, with death tolls. Pick the powers; for the US, rankings by president and party.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/regime-change/">Open map</a>
+          <a href="https://github.com/wilfredwaters/regime-change">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="tile injury">
+      <a class="img" href="https://wilfredwaters.github.io/usaid-deaths/" aria-hidden="true" tabindex="-1"><img src="img/usaid-deaths.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+          <p class="stage injury">Moral Injury 7</p>
+        <h3><a href="https://wilfredwaters.github.io/usaid-deaths/">“Not a Single Name”: Deaths After the USAID Cuts</a></h3>
+        <p>61 people reported to have died after the 2025 US aid cuts, month by month on a globe, each with sources, against official claims that no one did. Content warning: deaths of children, suicide.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/usaid-deaths/">Open map</a>
+          <a href="https://github.com/wilfredwaters/usaid-deaths">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="tile injury">
+      <a class="img" href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/" aria-hidden="true" tabindex="-1"><img src="img/confederate-monuments-and-lynchings.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+          <p class="stage injury">Moral Injury 8</p>
+        <h3><a href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/">Monuments and Lynchings</a></h3>
+        <p>A timeline map of Confederate monument dedications and removals over lynching victims in the United States, 1865 to today. Content warning: racial terror killings.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/confederate-monuments-and-lynchings/">Open map</a>
+          <a href="https://github.com/wilfredwaters/confederate-monuments-and-lynchings">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="tile repair">
+      <a class="img" href="https://wilfredwaters.github.io/atlanta-geographical-expedition/" aria-hidden="true" tabindex="-1"><img src="img/atlanta-geographical-expedition.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+          <p class="stage repair">Moral Repair 2</p>
+        <h3><a href="https://wilfredwaters.github.io/atlanta-geographical-expedition/">Atlanta Geographical Expedition</a></h3>
+        <p>CDC Social Vulnerability Index by census tract for Atlanta and Metro Detroit, with each tract's structural drivers, set against 1930s redlining maps and historic streetcar lines. A 3D view raises the tracts into terrain.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/atlanta-geographical-expedition/">Open map</a>
+          <a href="https://github.com/wilfredwaters/atlanta-geographical-expedition">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
   </div>
 
   <footer>By Wil Waters, <a href="https://www.meetup.com/atlanta-geographical-expedition/">Atlanta Geographical Expedition</a>.</footer>
 </main>
+<script>
+// Lay the tiles out as a snake, in career order, and draw an arrow from each to the next:
+//   1 ──► 2 ──► 3
+//               │
+//   6 ◄── 5 ◄── 4
+//   │
+//   7 ──► ...
+// Source order stays 1..10 for screen readers; only the grid placement snakes.
+const MIN_TILE = 300, PAD = 8, HEAD = 23;   // HEAD: px the arrowhead reaches past the shaft, so the shaft stops at its base
+const svg = document.getElementById('arrows');
+const main = document.querySelector('main');
+const grid = main.querySelector('.grid');
+const tiles = [...grid.querySelectorAll('.tile')];
+
+function place() {
+  const gap = parseFloat(getComputedStyle(grid).columnGap);
+  const cols = Math.max(1, Math.floor((grid.clientWidth + gap) / (MIN_TILE + gap)));
+  grid.style.gridTemplateColumns = `repeat(${cols},minmax(0,1fr))`;
+  tiles.forEach((t, i) => {
+    const row = Math.floor(i / cols), pos = i % cols;
+    t.style.gridRow = row + 1;
+    t.style.gridColumn = (row % 2 ? cols - pos : pos + 1);
+  });
+}
+
+function draw() {
+  place();
+  svg.querySelectorAll('path.link').forEach(p => p.remove());
+  const o = main.getBoundingClientRect();
+  const x = v => v - o.left, y = v => v - o.top;
+
+  for (let i = 1; i < tiles.length; i++) {
+    const a = tiles[i - 1].getBoundingClientRect(), b = tiles[i].getBoundingClientRect();
+    let d;
+
+    if (Math.abs(a.top - b.top) < 2) {
+      // Same row: left to right on even rows, right to left on odd ones.
+      const my = y(a.top + a.height / 2);
+      d = b.left > a.left
+        ? `M${x(a.right) + PAD} ${my}H${x(b.left) - PAD - HEAD}`
+        : `M${x(a.left) - PAD} ${my}H${x(b.right) + PAD + HEAD}`;
+    } else {
+      // Row turn: straight down, same column.
+      const mx = x(a.left + a.width / 2);
+      d = `M${mx} ${y(a.bottom) + PAD}V${y(b.top) - PAD - HEAD}`;
+    }
+
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('class', 'link');
+    p.setAttribute('d', d);
+    p.setAttribute('marker-end', 'url(#head)');
+    svg.appendChild(p);
+  }
+}
+
+new ResizeObserver(draw).observe(main);
+</script>
 </body>
 </html>
