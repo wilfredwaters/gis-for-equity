@@ -167,6 +167,18 @@ footer a{color:var(--accent)}
         </div>
       </div>
     </article>
+    <article class="tile repair">
+      <a class="img" href="https://wilfredwaters.github.io/dekalb-school-vacancy/" aria-hidden="true" tabindex="-1"><img src="img/dekalb-school-vacancy.jpg" alt="" loading="lazy"></a>
+      <div class="body">
+          <p class="stage repair">Moral Repair 3</p>
+        <h3><a href="https://wilfredwaters.github.io/dekalb-school-vacancy/">DeKalb's Empty Seats</a></h3>
+        <p>How full every public school in DeKalb County, Georgia is, by attendance zone, with the number of empty seats and the zones where poverty or no diploma drives vulnerability. Replay every school from 1970 to 2026.</p>
+        <div class="links">
+          <a class="app" href="https://wilfredwaters.github.io/dekalb-school-vacancy/">Open map</a>
+          <a href="https://github.com/wilfredwaters/dekalb-school-vacancy">Code on GitHub</a>
+        </div>
+      </div>
+    </article>
   </div>
 
   <footer>By Wil Waters, <a href="https://www.meetup.com/atlanta-geographical-expedition/">Atlanta Geographical Expedition</a>.</footer>
@@ -178,7 +190,7 @@ footer a{color:var(--accent)}
 //   6 ◄── 5 ◄── 4
 //   │
 //   7 ──► ...
-// Source order stays 1..10 for screen readers; only the grid placement snakes.
+// Source order stays 1..11 for screen readers; only the grid placement snakes.
 const MIN_TILE = 300, PAD = 8, HEAD = 23;   // HEAD: px the arrowhead reaches past the shaft, so the shaft stops at its base
 const svg = document.getElementById('arrows');
 const main = document.querySelector('main');
